@@ -1,0 +1,183 @@
+/* ---------- GENERAL ---------- */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: white;
+    color: black;
+}
+
+/* ---------- HEADER ---------- */
+/* === HEADER === */
+header {
+  background-color: #000000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  border-bottom: 1px solid #000000;
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 1.6em;
+  letter-spacing: 1px;
+}
+
+nav {
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #ffffff;
+  font-size: 0.95em;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #ffffff;
+}
+
+.main {
+  max-width: 1100px;
+  margin: 60px auto;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  font-size: 2.2em;
+  letter-spacing: 1px;
+  margin-bottom: 40px;
+}
+
+p {
+    opacity: 0.8;
+    color: #000000;
+    text-align: center;
+}
+
+/* ---------- SECCIÓN PRINCIPAL ---------- */
+.support-container {
+    display: flex;
+    justify-content: space-around;
+    padding: 40px 20px;
+    flex-wrap: wrap;
+    background-color: white;
+}
+
+.support-column {
+    width: 30%;
+    min-width: 260px;
+}
+
+.support-column h3 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: black;
+    text-align: center;
+}
+
+.support-column p {
+    margin: 8px 0;
+    opacity: 0.8;
+    cursor: pointer;
+    color: black;
+}
+
+.support-column p:hover {
+    opacity: 1;
+}
+
+/* ---------- FOOTER ---------- */
+.footer {
+    background-color: #111;
+    padding: 40px;
+    margin-top: 40px;
+    color: white;
+}
+
+.footer-columns {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.footer-col {
+    width: 22%;
+    min-width: 200px;
+}
+
+.footer-col h4 {
+    font-size: 16px;
+    margin-bottom: 10px;
+    font-weight: bold;
+    color: white;
+}
+
+.footer-col p {
+    margin: 8px 0;
+    opacity: 0.7;
+    cursor: pointer;
+    color: white;
+}
+
+.footer-col p:hover {
+    opacity: 1;
+}
+
+/* --- LIBRO DE RECLAMACIONES COMO BOTÓN --- */
+.libro-btn {
+    background: transparent;
+    border: 2px solid white;
+    padding: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.3s ease;
+}
+
+.libro-btn:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: scale(1.05);
+}
+
+.footer-col.libro .libro-img {
+    width: 150px;
+    filter: brightness(100%);
+}
+
+/* --- REDES SOCIALES --- */
+.social-under-book {
+    margin-top: 18px;
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.social-btn {
+    width: 45px;
+    height: 45px;
+    border: 2px solid white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    background: transparent;
+    transition: 0.3s ease;
+}
+
+.social-under-book img {
+    width: 60%;
+    height: 60%;
+    filter: brightness(0) invert(1);
+}
+
+.social-btn:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: scale(1.05);
+}
